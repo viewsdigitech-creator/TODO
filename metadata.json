@@ -1,0 +1,5 @@
+{
+  "name": "Modern Todo App",
+  "description": "A responsive and modern looking Todo application built with React, TypeScript, and Tailwind CSS. It allows users to add, complete, delete, and filter their tasks, with data persisted in local storage.",
+  "requestFramePermissions": []
+}
